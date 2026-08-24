@@ -1,0 +1,21 @@
+[title]
+title = "The Signal Engine GitLeaks Security Rules"
+
+[[rules]]
+id = "generic-api-key"
+description = "Generic API Key or Secret"
+regex = '''(?i)(api_key|apikey|secret_key|private_key)\s*[:=]\s*['"][0-9a-zA-Z\-_]{16,}['"]'''
+entropy = 3.5
+keywords = ["api_key", "secret_key"]
+
+[[rules]]
+id = "stripe-secret"
+description = "Stripe Live Secret Key"
+regex = '''sk_live_[0-9a-zA-Z]{24}'''
+keywords = ["sk_live_"]
+
+[[rules]]
+id = "resend-api-key"
+description = "Resend API Key"
+regex = '''re_[0-9a-zA-Z]{24,}'''
+keywords = ["re_"]

@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment Secrets
+.env
+.env.local
+.env.production
+
+# Logs & Local Storage
+logs/*.log
+logs/*.jsonl
+!logs/.gitkeep
+data/local_db.json
+
+# OS Files
+.DS_Store
+Thumbs.db

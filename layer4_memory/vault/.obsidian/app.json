@@ -1,0 +1,9 @@
+{
+  "readableLineLength": true,
+  "strictLineBreaks": false,
+  "autoPairMarkdown": true,
+  "autoPairBrackets": true,
+  "showLineNumber": true,
+  "useTab": false,
+  "tabSize": 2
+}

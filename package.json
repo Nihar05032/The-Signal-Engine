@@ -1,0 +1,31 @@
+{
+  "name": "the-signal-engine",
+  "version": "1.0.0",
+  "description": "An AI-Driven Market Intelligence, Client Acquisition & Always-On Delivery System",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node tests/signalEngine.test.js",
+    "signal": "node cli.js",
+    "audit": "node cli.js audit",
+    "scrape": "node cli.js scrape",
+    "brief": "node cli.js brief"
+  },
+  "keywords": [
+    "market-intelligence",
+    "lead-generation",
+    "hermes-agent",
+    "obsidian-memory",
+    "crm",
+    "autonomous-pipeline"
+  ],
+  "author": "The Signal Engine Core",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}

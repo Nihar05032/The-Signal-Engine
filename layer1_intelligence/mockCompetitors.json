@@ -1,0 +1,93 @@
+[
+  {
+    "id": "comp_apollo_ai",
+    "name": "Apollo Flow AI",
+    "url": "https://apolloflow.mock.io",
+    "category": "Lead Scraping & Outbound",
+    "pricing": {
+      "starter": 99,
+      "pro": 299,
+      "enterprise": 899,
+      "model": "Per seat / month with hard credits"
+    },
+    "features": [
+      "B2B Database Search",
+      "Cold Email Sequencer",
+      "Chrome Extension",
+      "Basic CSV Export"
+    ],
+    "weaknesses": [
+      "High bounce rate on unverified emails (14%)",
+      "No autonomous market repositioning",
+      "Disconnected from CRM memory or vector context",
+      "Opaque credit consumption and hidden overage fees"
+    ],
+    "strengths": [
+      "Large legacy contact index",
+      "Simple UI for junior SDRs"
+    ],
+    "vulnerabilityScore": 82,
+    "lastSignal": "Raised pricing by 25% on mid-tier plans without adding automated verification.",
+    "signalTimestamp": "2026-08-20T10:15:00Z"
+  },
+  {
+    "id": "comp_synth_outreach",
+    "name": "SynthOutreach Enterprise",
+    "url": "https://synthoutreach.mock.io",
+    "category": "AI SDR Agent",
+    "pricing": {
+      "starter": 499,
+      "pro": 1200,
+      "enterprise": 3500,
+      "model": "Annual contract with expensive onboarding"
+    },
+    "features": [
+      "Autonomous LinkedIn Messages",
+      "Multi-channel sequences",
+      "Generic GPT-4 copy generation"
+    ],
+    "weaknesses": [
+      "Requires $3k mandatory setup fee",
+      "No real-time competitor intelligence scraping",
+      "Generic template responses trigger spam filters",
+      "Zero on-premise or local data governance options"
+    ],
+    "strengths": [
+      "Brand recognition among enterprise SDR teams",
+      "Salesforce native integration"
+    ],
+    "vulnerabilityScore": 74,
+    "lastSignal": "Users complaining on Twitter/Reddit about rigid 12-month lock-in contracts.",
+    "signalTimestamp": "2026-08-22T14:30:00Z"
+  },
+  {
+    "id": "comp_smartlead_clone",
+    "name": "HyperInbox AI",
+    "url": "https://hyperinbox.mock.io",
+    "category": "Cold Email Infrastructure",
+    "pricing": {
+      "starter": 49,
+      "pro": 149,
+      "enterprise": 450,
+      "model": "Per connected mailbox"
+    },
+    "features": [
+      "Unlimited Warmup",
+      "Multi-inbox rotation",
+      "Basic webhook triggers"
+    ],
+    "weaknesses": [
+      "Zero inbound landing page generation",
+      "No integrated lead qualification scoring",
+      "No persistent memory / Obsidian context engine",
+      "Requires external tools for scraping and qualification"
+    ],
+    "strengths": [
+      "Fast warmup algorithm",
+      "Affordable entry pricing"
+    ],
+    "vulnerabilityScore": 68,
+    "lastSignal": "Announced roadmap delay for automated AI qualification engine.",
+    "signalTimestamp": "2026-08-23T09:00:00Z"
+  }
+]
